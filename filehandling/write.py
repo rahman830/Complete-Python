@@ -1,0 +1,5 @@
+f = open("filehandling/demo.text", "w")
+f.write("This is a demo file.")
+f.write("\nThis file is created for testing purposes.")
+f.write("\nAppend this line to the file.")
+f.close()
